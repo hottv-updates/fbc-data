@@ -1,0 +1,14 @@
+{
+  "fb_versions": {
+    "channels": 4,
+    "movies": 4,
+    "series": 5
+  },
+  "generated_at": "2026-12-12T03:44:09.430409550Z",
+  "encrypted": true,
+  "cipher": "aes-256-gcm",
+  "channels": null,
+  "movies": { "hash": "cf0880b5069cefec54b7ca2a3110d761ee4e892389f575fdf1f6aeaf22a7c9db", "size": 17010680, "count": 10013 },
+  "series": null,
+  "source_url_hash": "382b7eb9508d7e966ac71a58f1f7f26c7862a55eddb0bdf2afba96393c657634"
+}
