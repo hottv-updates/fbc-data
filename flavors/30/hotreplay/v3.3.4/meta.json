@@ -4,10 +4,10 @@
     "movies": 4,
     "series": 5
   },
-  "generated_at": "2026-12-26T13:08:02.234727353Z",
+  "generated_at": "2026-12-26T13:19:35.285281123Z",
   "encrypted": true,
   "cipher": "aes-256-gcm",
-  "channels": { "hash": "cbef3ab37259017dbb9b387784794ff232c74f026197dc667e68e11726033b0b", "size": 41852048, "count": 2035 },
+  "channels": { "hash": "d633b0e97a0425fd23bba2c4702622c31da3cac24216fe73ee7e298ec1cba6ad", "size": 41851248, "count": 2035 },
   "movies": null,
   "series": null,
   "source_url_hash": "88c3082538479f311fce43f05631af71f6b4b015187eaf164364e228cd8264aa"
