@@ -1,0 +1,14 @@
+{
+  "fb_versions": {
+    "channels": 4,
+    "movies": 4,
+    "series": 5
+  },
+  "generated_at": "2026-12-21T00:45:36.485630526Z",
+  "encrypted": true,
+  "cipher": "aes-256-gcm",
+  "channels": { "hash": "fc70a376eeb0baace9457760ccbad155a75f9001cdab151c22c18fd19559bdb4", "size": 230276, "count": 696 },
+  "movies": { "hash": "e3eced65f794ad152a3042428121bc31711b696bff426ee26c2c728e918bc776", "size": 76, "count": 0 },
+  "series": { "hash": "6fb7eef77481ec49369af53d9b94b696fce92edd0201f13cf71c1232f8dfe6a7", "size": 76, "count": 0 },
+  "source_url_hash": "f31066f37c11b1801bdc8d3b35dd2d4df443e33d03e1d438a750eb9b4245cdf8"
+}
