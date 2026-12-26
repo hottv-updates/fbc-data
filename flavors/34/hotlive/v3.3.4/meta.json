@@ -4,7 +4,7 @@
     "movies": 4,
     "series": 5
   },
-  "generated_at": "2026-12-26T04:10:41.247020622Z",
+  "generated_at": "2026-12-26T04:11:02.636002270Z",
   "encrypted": true,
   "cipher": "aes-256-gcm",
   "channels": { "hash": "76cff9ac6c2c3437b62511c99864434c1f0ff8dc75eb003e1e0667618f3d15f9", "size": 41490680, "count": 2035 },
